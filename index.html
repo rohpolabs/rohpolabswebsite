@@ -132,54 +132,123 @@
                 </p>
             </div>
 
-            <!-- Featured App -->
-            <div style="max-width: 800px; margin: 0 auto;">
+            <!-- Featured Apps Grid -->
+            <div class="grid grid-3">
+                <!-- Mark 365 -->
                 <div class="app-card">
-                    <div class="app-card-header">
+                    <div class="app-card-header" style="background: linear-gradient(135deg, var(--primary-purple), var(--secondary-blue));">
                         <div style="text-align: center;">
-                            <div style="background: white; width: 80px; height: 80px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-lg);">
-                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M9 11L12 14L22 4" stroke="url(#appGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M21 12V19C21 20.1 20.1 21 19 21H5C3.9 21 3 20.1 3 19V5C3 3.9 3.9 3 5 3H16" stroke="url(#appGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <div style="background: white; width: 64px; height: 64px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-md);">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="3" y="4" width="18" height="16" rx="2" stroke="url(#appGradientM365Home)" stroke-width="2.5" fill="none"/>
+                                    <path d="M9 10L9 14M12 10L12 14M15 10L15 14M6 4H18" stroke="url(#appGradientM365Home)" stroke-width="2.5" stroke-linecap="round"/>
                                     <defs>
-                                        <linearGradient id="appGradient" x1="3" y1="3" x2="21" y2="21">
+                                        <linearGradient id="appGradientM365Home" x1="3" y1="4" x2="21" y2="20">
                                             <stop stop-color="#8B5CF6"/>
-                                            <stop offset="1" stop-color="#F43F5E"/>
+                                            <stop offset="1" stop-color="#3B82F6"/>
                                         </linearGradient>
                                     </defs>
                                 </svg>
                             </div>
-                            <h3 style="color: white; font-size: 1.8rem;">Coming Soon: My First App</h3>
-                            <p style="color: rgba(255,255,255,0.9);">An innovative utility that solves everyday problems with creative design</p>
+                            <h3 style="color: white; font-size: 1.5rem;">Mark 365</h3>
+                            <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;">The Life Calendar</p>
                         </div>
                     </div>
                     <div class="app-card-content">
-                        <h3 class="app-title">Exciting Things Are Coming!</h3>
                         <p class="app-description">
-                            I'm currently working hard on my first mobile application - a unique utility tool that combines
-                            practical functionality with creative, colorful design. This app represents everything I believe
-                            in: solving real problems, delighting users, and making technology more approachable.
-                        </p>
-                        <p class="app-description">
-                            Stay tuned for the launch! The app will be available on both Google Play Store and Apple App Store,
-                            bringing innovative solutions to your fingertips.
+                            Track your life journey one day at a time with emoji-based calendar entries, daily notes, and complete offline privacy.
                         </p>
                         <div class="app-tags">
-                            <span class="tag tag-purple">Utilities</span>
-                            <span class="tag tag-blue">Productivity</span>
-                            <span class="tag tag-coral">Creative Design</span>
-                            <span class="tag tag-lime">Coming Soon</span>
+                            <span class="tag tag-purple">Lifestyle</span>
+                            <span class="tag tag-blue">Calendar</span>
+                            <span class="tag tag-lime">Privacy First</span>
                         </div>
-                        <div style="display: flex; gap: var(--space-md); flex-wrap: wrap;">
-                            <button class="btn btn-primary" disabled style="opacity: 0.7; cursor: not-allowed;">
-                                🚀 Launching Soon
-                            </button>
-                            <a href="apps/index.html" class="btn btn-secondary">
-                                📱 View All Apps
-                            </a>
+                        <div style="display: flex; gap: var(--space-sm); margin-top: var(--space-md); flex-wrap: wrap;">
+                            <a href="apps/Mark365/privacy-policy.html" class="btn btn-primary" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Privacy Policy</a>
+                            <a href="apps/Mark365/terms-of-service.html" class="btn btn-secondary" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Terms</a>
                         </div>
                     </div>
                 </div>
+
+                <!-- Praya -->
+                <div class="app-card">
+                    <div class="app-card-header" style="background: linear-gradient(135deg, var(--accent-coral), var(--primary-purple));">
+                        <div style="text-align: center;">
+                            <div style="background: white; width: 64px; height: 64px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-md);">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="url(#appGradientPrayaHome)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M14 2c2.5 1 4.5 3 5.5 5.5M14 6c1.5.5 2.5 1.5 3 3" stroke="url(#appGradientPrayaHome)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <defs>
+                                        <linearGradient id="appGradientPrayaHome" x1="2" y1="2" x2="22" y2="22">
+                                            <stop stop-color="#F43F5E"/>
+                                            <stop offset="1" stop-color="#8B5CF6"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h3 style="color: white; font-size: 1.5rem;">Praya</h3>
+                            <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;">Wake Up Call Alarm</p>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <p class="app-description">
+                            Simulated phone call alarms with personalized voice messages, Bible verses, Gita shlokas, and streak tracking.
+                        </p>
+                        <div class="app-tags">
+                            <span class="tag tag-coral">Alarm & Clock</span>
+                            <span class="tag tag-purple">Utilities</span>
+                            <span class="tag tag-lime">Privacy First</span>
+                        </div>
+                        <div style="display: flex; gap: var(--space-sm); margin-top: var(--space-md); flex-wrap: wrap;">
+                            <a href="apps/Praya/privacy-policy.html" class="btn btn-primary" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Privacy Policy</a>
+                            <a href="apps/Praya/terms-of-service.html" class="btn btn-secondary" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Terms</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Draw Music -->
+                <div class="app-card">
+                    <div class="app-card-header" style="background: linear-gradient(135deg, var(--highlight-lime), var(--secondary-blue));">
+                        <div style="text-align: center;">
+                            <div style="background: white; width: 64px; height: 64px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-md);">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 18V5l12-2v13" stroke="url(#appGradientDMHome)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="6" cy="18" r="3" stroke="url(#appGradientDMHome)" stroke-width="2.2" fill="none"/>
+                                    <circle cx="18" cy="16" r="3" stroke="url(#appGradientDMHome)" stroke-width="2.2" fill="none"/>
+                                    <path d="M3 21l3-3" stroke="url(#appGradientDMHome)" stroke-width="2" stroke-linecap="round"/>
+                                    <defs>
+                                        <linearGradient id="appGradientDMHome" x1="3" y1="3" x2="21" y2="21">
+                                            <stop stop-color="#84CC16"/>
+                                            <stop offset="1" stop-color="#3B82F6"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h3 style="color: white; font-size: 1.5rem;">Draw Music</h3>
+                            <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;">Visual Music Sequencer</p>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <p class="app-description">
+                            Compose looping melodies by drawing colorful strokes mapped to real instruments with WAV and MP4 export.
+                        </p>
+                        <div class="app-tags">
+                            <span class="tag tag-lime">Creativity</span>
+                            <span class="tag tag-blue">Music</span>
+                            <span class="tag tag-purple">Privacy First</span>
+                        </div>
+                        <div style="display: flex; gap: var(--space-sm); margin-top: var(--space-md); flex-wrap: wrap;">
+                            <a href="apps/DrawMusic/privacy-policy.html" class="btn btn-primary" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Privacy Policy</a>
+                            <a href="apps/DrawMusic/terms-of-service.html" class="btn btn-secondary" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Terms</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: var(--space-2xl);">
+                <a href="apps/index.html" class="btn btn-secondary" style="font-size: 1.1rem; padding: var(--space-md) var(--space-xl);">
+                    📱 Explore All Mobile Apps & Legal Docs
+                </a>
             </div>
         </div>
     </section>

@@ -60,8 +60,10 @@
                     Welcome to my app collection! I create colorful, innovative mobile applications that solve real-world problems.
                     Each app is carefully crafted with user experience, privacy, and creativity in mind.
                 </p>
-                <div class="hero-actions">
-                    <a href="#mark365" class="btn btn-primary">Featured App</a>
+                <div class="hero-actions" style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                    <a href="#mark365" class="btn btn-primary">Mark 365</a>
+                    <a href="#praya" class="btn btn-secondary">Praya</a>
+                    <a href="#drawmusic" class="btn btn-primary" style="background: linear-gradient(135deg, var(--accent-coral), var(--primary-purple));">Draw Music</a>
                     <a href="#all-apps" class="btn btn-secondary">All Apps</a>
                 </div>
             </div>
@@ -162,6 +164,199 @@
         </div>
     </section>
 
+    <!-- Praya Featured Section -->
+    <section id="praya" class="section" style="background: linear-gradient(135deg, rgba(244, 63, 94, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);">
+        <div class="container">
+            <div class="section-title">
+                <h2>⏰ Praya - Wake Up Call Alarm</h2>
+                <p style="max-width: 600px; margin: 0 auto; font-size: 1.2rem;">
+                    Realistic simulated phone calls with personalized voice messages, scripture & daily motivation
+                </p>
+            </div>
+
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <div class="app-card" style="border: 2px solid transparent; background-clip: padding-box;">
+                    <div class="app-card-header" style="background: linear-gradient(135deg, var(--accent-coral), var(--primary-purple));">
+                        <div style="text-align: center;">
+                            <div style="background: white; width: 100px; height: 100px; border-radius: var(--radius-2xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-xl);">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="url(#prayaGradient)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M14 2c2.5 1 4.5 3 5.5 5.5M14 6c1.5.5 2.5 1.5 3 3" stroke="url(#prayaGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <defs>
+                                        <linearGradient id="prayaGradient" x1="2" y1="2" x2="22" y2="22">
+                                            <stop stop-color="#F43F5E"/>
+                                            <stop offset="1" stop-color="#8B5CF6"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div style="background: rgba(255,255,255,0.2); padding: var(--space-sm) var(--space-md); border-radius: var(--radius-full); display: inline-block; margin-bottom: var(--space-md);">
+                                <span style="color: white; font-weight: bold; font-size: 0.875rem;">📱 AVAILABLE NOW</span>
+                            </div>
+                            <h2 style="color: white; font-size: 2.5rem; margin-bottom: var(--space-sm); text-shadow: 0 2px 10px rgba(0,0,0,0.2);">Praya - Wake Up Call Alarm</h2>
+                            <p style="color: rgba(255,255,255,0.95); font-size: 1.3rem; max-width: 550px; margin: 0 auto;">
+                                Wake up to inspiring simulated incoming calls with voice messages, scripture, and habit streaks
+                            </p>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <div style="margin-bottom: var(--space-xl);">
+                            <h3 style="color: var(--neutral-900); font-size: 1.8rem; margin-bottom: var(--space-md);">A Smarter, Gentler Way to Wake Up</h3>
+                            <p style="font-size: 1.1rem; line-height: 1.7; color: var(--neutral-700);">
+                                Praya transforms routine alarms into engaging, realistic phone calls that ring right on your lock screen.
+                                Instead of repetitive beeps, choose from personalized voice messages, daily task reminders, inspirational
+                                Bible verses, Bhagavad Gita shlokas, or motivational quotes read aloud to jumpstart your day.
+                            </p>
+                        </div>
+
+                        <div style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); margin-bottom: var(--space-xl); display: grid;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--accent-coral);">📞</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">Incoming Call UI</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Full-screen incoming call over lock screen</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--primary-purple);">🎙️</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">Voice Recordings</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Record custom voice messages & alarms</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--secondary-blue);">📖</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">Daily Inspiration</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Bible verses, Gita shlokas & motivation</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--highlight-lime);">🔥</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">Answer Streaks</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Daily streak tracking for discipline</p>
+                            </div>
+                        </div>
+
+                        <div class="app-tags" style="justify-content: center;">
+                            <span class="tag tag-coral">Alarm & Clock</span>
+                            <span class="tag tag-purple">Utilities</span>
+                            <span class="tag tag-blue">Productivity</span>
+                            <span class="tag tag-lime">Privacy First</span>
+                        </div>
+
+                        <div style="text-align: center; margin-top: var(--space-xl);">
+                            <div style="background: linear-gradient(135deg, rgba(244, 63, 94, 0.1), rgba(139, 92, 246, 0.1)); padding: var(--space-xl); border-radius: var(--radius-xl); margin-bottom: var(--space-xl);">
+                                <h4 style="color: var(--primary-purple); margin-bottom: var(--space-md);">🔒 100% On-Device Privacy</h4>
+                                <p style="color: var(--neutral-700); font-size: 1.1rem; margin-bottom: var(--space-md);">
+                                    All your voice recordings, custom ringtones, call history, and alarm configurations stay strictly on your device.
+                                    No account required. We never upload your audio or alarm data to our servers.
+                                </p>
+                            </div>
+
+                            <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                                <a href="Praya/privacy-policy.html" class="btn btn-primary">Privacy Policy</a>
+                                <a href="Praya/terms-of-service.html" class="btn btn-secondary">Terms of Service</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Draw Music Featured Section -->
+    <section id="drawmusic" class="section" style="background: linear-gradient(135deg, rgba(132, 204, 22, 0.05) 0%, rgba(59, 130, 246, 0.05) 100%);">
+        <div class="container">
+            <div class="section-title">
+                <h2>🎨 Draw Music — Music Making & Visual Canvas</h2>
+                <p style="max-width: 600px; margin: 0 auto; font-size: 1.2rem;">
+                    Compose looping musical melodies by drawing colorful strokes mapped to real instruments
+                </p>
+            </div>
+
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <div class="app-card" style="border: 2px solid transparent; background-clip: padding-box;">
+                    <div class="app-card-header" style="background: linear-gradient(135deg, var(--highlight-lime), var(--secondary-blue));">
+                        <div style="text-align: center;">
+                            <div style="background: white; width: 100px; height: 100px; border-radius: var(--radius-2xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-xl);">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 18V5l12-2v13" stroke="url(#dmGradient)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="6" cy="18" r="3" stroke="url(#dmGradient)" stroke-width="2.5" fill="none"/>
+                                    <circle cx="18" cy="16" r="3" stroke="url(#dmGradient)" stroke-width="2.5" fill="none"/>
+                                    <path d="M3 21l3-3" stroke="url(#dmGradient)" stroke-width="2" stroke-linecap="round"/>
+                                    <defs>
+                                        <linearGradient id="dmGradient" x1="3" y1="3" x2="21" y2="21">
+                                            <stop stop-color="#84CC16"/>
+                                            <stop offset="1" stop-color="#3B82F6"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div style="background: rgba(255,255,255,0.2); padding: var(--space-sm) var(--space-md); border-radius: var(--radius-full); display: inline-block; margin-bottom: var(--space-md);">
+                                <span style="color: white; font-weight: bold; font-size: 0.875rem;">🎨 AVAILABLE NOW</span>
+                            </div>
+                            <h2 style="color: white; font-size: 2.5rem; margin-bottom: var(--space-sm); text-shadow: 0 2px 10px rgba(0,0,0,0.2);">Draw Music — Visual Music Maker</h2>
+                            <p style="color: rgba(255,255,255,0.95); font-size: 1.3rem; max-width: 550px; margin: 0 auto;">
+                                Turn your drawings into songs with real-time polyphonic audio synthesis & video export
+                            </p>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <div style="margin-bottom: var(--space-xl);">
+                            <h3 style="color: var(--neutral-900); font-size: 1.8rem; margin-bottom: var(--space-md);">Visual Art Meets Musical Composition</h3>
+                            <p style="font-size: 1.1rem; line-height: 1.7; color: var(--neutral-700);">
+                                Draw Music is an intuitive creative studio where every visual stroke plays musical notes in real time.
+                                Paint melodies across the canvas with instruments ranging from Grand Piano and Acoustic Guitar to
+                                808 Bass, Cello, and Synth Leads. Customize tempo, musical scales, and export high-quality WAV audio loops
+                                or animated MP4 visual music videos.
+                            </p>
+                        </div>
+
+                        <div style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-md); margin-bottom: var(--space-xl); display: grid;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--highlight-lime);">🎨</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">Visual Sequencer</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Colorful strokes mapped to musical pitches</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--secondary-blue);">🎹</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">Rich Synthesizers</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Piano, 808 Bass, Guitars, Strings & Flute</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--primary-purple);">🎬</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">WAV & MP4 Export</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Lossless audio loops & animated music videos</p>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold; color: var(--accent-coral);">💎</div>
+                                <h4 style="color: var(--neutral-800); margin-bottom: var(--space-sm);">100% User Rights</h4>
+                                <p style="font-size: 0.9rem; color: var(--neutral-600);">Full commercial rights to your creations</p>
+                            </div>
+                        </div>
+
+                        <div class="app-tags" style="justify-content: center;">
+                            <span class="tag tag-lime">Creativity</span>
+                            <span class="tag tag-blue">Music & Audio</span>
+                            <span class="tag tag-purple">Visual Sequencer</span>
+                            <span class="tag tag-coral">Privacy First</span>
+                        </div>
+
+                        <div style="text-align: center; margin-top: var(--space-xl);">
+                            <div style="background: linear-gradient(135deg, rgba(132, 204, 22, 0.1), rgba(59, 130, 246, 0.1)); padding: var(--space-xl); border-radius: var(--radius-xl); margin-bottom: var(--space-xl);">
+                                <h4 style="color: var(--secondary-blue); margin-bottom: var(--space-md);">🔒 Complete Creative Ownership & Privacy</h4>
+                                <p style="color: var(--neutral-700); font-size: 1.1rem; margin-bottom: var(--space-md);">
+                                    All your artwork, compositions, and imported background reference photos remain 100% on your device.
+                                    You own full copyright and commercial rights to every track and video you export.
+                                </p>
+                            </div>
+
+                            <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                                <a href="DrawMusic/privacy-policy.html" class="btn btn-primary">Privacy Policy</a>
+                                <a href="DrawMusic/terms-of-service.html" class="btn btn-secondary">Terms of Service</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- All Apps Section -->
     <section id="all-apps" class="section">
         <div class="container">
@@ -245,6 +440,84 @@
                         <div style="display: flex; gap: var(--space-md); margin-top: var(--space-lg);">
                             <a href="taskmaster-pro/privacy-policy.html" class="btn btn-primary">Privacy Policy</a>
                             <a href="taskmaster-pro/terms-of-service.html" class="btn btn-secondary">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Praya App -->
+                <div class="app-card">
+                    <div class="app-card-header" style="background: linear-gradient(135deg, var(--accent-coral), var(--primary-purple));">
+                        <div style="text-align: center;">
+                            <div style="background: white; width: 80px; height: 80px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-lg);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="url(#appGradientPraya)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M14 2c2.5 1 4.5 3 5.5 5.5M14 6c1.5.5 2.5 1.5 3 3" stroke="url(#appGradientPraya)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <defs>
+                                        <linearGradient id="appGradientPraya" x1="2" y1="2" x2="22" y2="22">
+                                            <stop stop-color="#F43F5E"/>
+                                            <stop offset="1" stop-color="#8B5CF6"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h3 style="color: white; font-size: 1.8rem;">Praya</h3>
+                            <p style="color: rgba(255,255,255,0.9);">Wake up call alarm with personalized voice & scripture</p>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3 class="app-title">Praya</h3>
+                        <p class="app-description">
+                            Simulated phone call alarms on your lock screen with personal voice recordings,
+                            daily task lists, Bible verses, Gita shlokas, and motivational quotes.
+                        </p>
+                        <div class="app-tags">
+                            <span class="tag tag-coral">Alarm & Clock</span>
+                            <span class="tag tag-purple">Voice Notes</span>
+                            <span class="tag tag-lime">Privacy First</span>
+                        </div>
+                        <div style="display: flex; gap: var(--space-md); margin-top: var(--space-lg);">
+                            <a href="Praya/privacy-policy.html" class="btn btn-primary">Privacy Policy</a>
+                            <a href="Praya/terms-of-service.html" class="btn btn-secondary">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Draw Music App -->
+                <div class="app-card">
+                    <div class="app-card-header" style="background: linear-gradient(135deg, var(--highlight-lime), var(--secondary-blue));">
+                        <div style="text-align: center;">
+                            <div style="background: white; width: 80px; height: 80px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-md); box-shadow: var(--shadow-lg);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 18V5l12-2v13" stroke="url(#appGradientDM)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="6" cy="18" r="3" stroke="url(#appGradientDM)" stroke-width="2.5" fill="none"/>
+                                    <circle cx="18" cy="16" r="3" stroke="url(#appGradientDM)" stroke-width="2.5" fill="none"/>
+                                    <path d="M3 21l3-3" stroke="url(#appGradientDM)" stroke-width="2" stroke-linecap="round"/>
+                                    <defs>
+                                        <linearGradient id="appGradientDM" x1="3" y1="3" x2="21" y2="21">
+                                            <stop stop-color="#84CC16"/>
+                                            <stop offset="1" stop-color="#3B82F6"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <h3 style="color: white; font-size: 1.8rem;">Draw Music</h3>
+                            <p style="color: rgba(255,255,255,0.9);">Visual canvas & music sequencer for creative melodies</p>
+                        </div>
+                    </div>
+                    <div class="app-card-content">
+                        <h3 class="app-title">Draw Music</h3>
+                        <p class="app-description">
+                            Turn your drawings into music in real time. Draw colorful strokes mapped to real instruments,
+                            customize scales and tempo, and export lossless audio loops or video clips.
+                        </p>
+                        <div class="app-tags">
+                            <span class="tag tag-lime">Creativity</span>
+                            <span class="tag tag-blue">Music</span>
+                            <span class="tag tag-purple">Visual Art</span>
+                        </div>
+                        <div style="display: flex; gap: var(--space-md); margin-top: var(--space-lg);">
+                            <a href="DrawMusic/privacy-policy.html" class="btn btn-primary">Privacy Policy</a>
+                            <a href="DrawMusic/terms-of-service.html" class="btn btn-secondary">Terms of Service</a>
                         </div>
                     </div>
                 </div>
